@@ -14,7 +14,7 @@ This work is not merely a technological application; it is a living documentatio
 
 #### كيف تبدأ؟ (نظام التفعيل الذاتي)
 لقد صممت نظام حماية يعتمد على ذكائك وذكاء خوارزميتي، دون الحاجة لأي تواصل خارجي:
-1. قم بزيارة الموقع الرسمي للمشروع عبر الرابط: [https://Code-Castle-Coder-Memoir.streamlit.app](https://Code-Castle-Coder-Memoir.streamlit.app)
+1. قم بزيارة الموقع الرسمي للمشروع عبر الرابط: [https://code-castle-coder-memoir.streamlit.app](https://code-castle-coder-memoir.streamlit.app)
 2. ستظهر لك في القائمة الجانبية "المعرف الفريد" (Unique Device ID) الخاص بجهازك.
 3. قم باستخراج الأرقام فقط من المعرف، وخذ **أول 4 أرقام** (من اليسار إلى اليمين بالترتيب).
 4. أدخل هذه الأرقام الأربعة ككلمة مرور، وستفتح القلعة أبوابها لك فوراً!
